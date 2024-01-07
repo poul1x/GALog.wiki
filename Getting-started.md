@@ -12,16 +12,16 @@ Using GALog is simple and straightforward. Let's see how to start log capture.
 
 ### Capture Pane
 
-The Capture Pane (fig. 1) displays a list of applications installed on the device.
+The *Capture Pane* (fig. 1) displays a list of applications installed on the device.
 
 <div align="center">
 <img src="https://github.com/poul1x/galog/assets/31695750/51fd7ece-cf61-4b5d-abb4-e55ab1c32c1b" align="center" alt="capture pane" height="400"/>
-</div> <p align="center">Figure 1 - Capture pane</p>
+</div> <p align="center">Figure 1 - Capture Pane</p>
 
 #### Select the desired app
 
 To select the desired App, do the following:
-1. Click on **Capture** -> **New** in the menu bar at the top to open the capture pane.
+1. Click on **Capture** -> **New** in the menu bar at the top to open the Capture Pane.
 2. Use the search input, located under the app list, to find your desired app.
 3. Click on the app with the mouse, then click the **Select** button to start capturing its log output.
 
@@ -29,7 +29,7 @@ To select the desired App, do the following:
 > Instead of clicking the **Select** button, you can use `<mouse double click>` on the application name.
 
 The process can be sped up with the use of the keyboard:
-1. Press `Ctrl+N` (`⌘+N` on Mac) to open the capture pane.
+1. Press `Ctrl+N` (`⌘+N` on Mac) to open the Capture Pane.
 2. Press `Ctrl+F` to focus on the search input and start entering the app name.
 3. Press `TAB` to switch to the app list and use ↑ and ↓ arrows to select the desired app.
 4. Press `Enter` to initiate the capture of the app's log output.
@@ -58,32 +58,36 @@ Sometimes issues may arise, causing GALog to be unable to retrieve the app list.
 
 ## Log Messages Pane
 
-The Log Messages Pane (fig. 2) displays the captured log output. Log messages appear as table rows, each with a specific background color corresponding to the message log level. Additionally, GALog shows its own messages on the pane, indicating app/process start/exit.
+The *Log Messages Pane* (fig. 2) displays the captured log output. Log messages appear as table rows, each with a specific background color corresponding to the message log level. Additionally, GALog shows its own messages on the pane, indicating app/process start/exit.
 
 <div align="center">
 <img src="https://github.com/poul1x/galog/assets/31695750/9f6c6ca4-0d76-45cc-8469-9bc8a8992300" align="center" alt="log messages pane" height="400"/>
-</div> <p align="center">Figure 2 - Log messages pane</p>
+</div> <p align="center">Figure 2 - Log Messages Pane</p>
 
 ### Message filtering
 
-GALog has a feature called **Message Filtering Mode** (fig. 3) which allows to filter messages by content and jump to the original location of the filtered message.
+GALog has a feature called *Message Filtering Mode* (fig. 3) which allows to filter messages by content and jump to the original location of the filtered message.
 
 <div align="center">
 <img src="https://github.com/poul1x/galog/assets/31695750/1d0a4fbc-9f74-4cd3-a684-86d1e9442c65" align="center" alt="message filtering mode" height="400"/>
-</div> <p align="center">Figure 3 - Message filtering mode</p>
+</div> <p align="center">Figure 3 - Message Filtering Mode</p>
 
-The basic usage of the Message filtering mode is as follows:
-- Click on **Capture** -> **Find** in the menu bar at the top to enable message filtering mode.
+The basic usage of the Message Filtering Mode is as follows:
+- Click on **Capture** -> **Find** in the menu bar at the top to enable Message Filtering Mode.
 - Fill the search input that appears at the bottom with some input, and click on the **Search** button.
 - Double-click on any filtered message to jump to its original location.
 - You're now out of the filtering mode. Explore the log messages around.
 - Press the `ESC` key to return back to the filtering mode.
+- Explore other search results
+- ...
+- Press the `ESC` key to return back to the filtering mode.
+- Press the `ESC` again to exit the Message Filtering Mode.
 
 > [!TIP]
 > Instead of clicking the **Select** button, you can press `Enter` directly from the search input.
 
 > [!TIP]
-> Instead of double-clicking on a filtered message, you can switch to the filtered messages list as you would with the app list in the capture pane and press `Enter` to jump to the original message location.
+> Instead of double-clicking on a filtered message, you can switch to the filtered messages list as you would with the app list in the Capture Pane and press `Enter` to jump to the original message location.
 
 ### Stopping log capture
 
@@ -111,7 +115,7 @@ The Log Message View Pane (fig. 4) is designed to display log messages that are 
 
 <div align="center">
 <img src="https://github.com/poul1x/galog/assets/31695750/1bfe29fe-6c29-4c65-9c5e-e44d0d87b5f3" align="center" alt="Log message view pane" height="400"/>
-</div> <p align="center">Figure 4 - Log message view pane</p>
+</div> <p align="center">Figure 4 - Log Message View Pane</p>
 
 To open the Log Message View Pane, select the message and press `Enter` or double-click on it.
 
