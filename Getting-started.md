@@ -1,5 +1,3 @@
-Welcome to the GALog user manual! 
-
 ## Before getting started
 
 Before getting started prepare your device to work with galog:
