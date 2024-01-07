@@ -57,3 +57,19 @@ The **Action** dropdown defines whether to launch the application or not before 
 Sometimes issues may arise, causing GALog to be unable to retrieve the app list. To allow for easy retries without reopening the capture pane each time, the **Reload packages** button has been added.
 
 ## Log messages pane
+
+### Stopping log capture
+
+### Saving log capture to file
+
+### Enable/disable live reload
+
+### Enable/disable highlighting
+
+### Show/hide line numbers
+
+## Log message view pane
+
+## Highlighting rules
+
+TODO
