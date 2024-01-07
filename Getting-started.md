@@ -121,7 +121,3 @@ To open the Log Message View Pane, select the message and press `Enter` or doubl
 
 > [!TIP]
 > Once the Log Messages View Pane is opened, you can press the `Enter` button to copy the log message to the clipboard.
-
-## Highlighting rules
-
-TODO
