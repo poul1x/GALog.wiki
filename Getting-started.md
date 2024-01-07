@@ -1,6 +1,6 @@
 ## Before getting started
 
-Before getting started, prepare your device to work with galog:
+Before getting started, prepare your device to work with GALog:
 
 1. Enable [developer mode](https://developer.android.com/studio/debug/dev-options) on your device.
 2. Enable [USB-debugging](https://developer.android.com/studio/debug/dev-options#Enable-debugging).
@@ -10,9 +10,9 @@ Before getting started, prepare your device to work with galog:
 
 Using GALog is simple and straightforward. Let's see how to start log capture.
 
-### Capture pane
+### Capture Pane
 
-The Capture pane (fig. 1) displays a list of applications installed on the device.
+The Capture Pane (fig. 1) displays a list of applications installed on the device.
 
 <div align="center">
 <img src="https://github.com/poul1x/galog/assets/31695750/51fd7ece-cf61-4b5d-abb4-e55ab1c32c1b" align="center" alt="capture pane" height="400"/>
@@ -56,28 +56,67 @@ The **Action** dropdown defines whether to launch the application or not before 
 
 Sometimes issues may arise, causing GALog to be unable to retrieve the app list. To allow for easy retries without reopening the capture pane each time, the **Reload packages** button has been added.
 
-## Log messages pane
+## Log Messages Pane
 
-Log messages pane (fig. 2) displays captured log output
+The Log Messages Pane (fig. 2) displays the captured log output. Log messages appear as table rows, each with a specific background color corresponding to the message log level. Additionally, GALog shows its own messages on the pane, indicating app/process start/exit.
 
 <div align="center">
 <img src="https://github.com/poul1x/galog/assets/31695750/9f6c6ca4-0d76-45cc-8469-9bc8a8992300" align="center" alt="log messages pane" height="400"/>
-</div> <p align="center">Figure 2 - Log mesages pane</p>
-
+</div> <p align="center">Figure 2 - Log messages pane</p>
 
 ### Message filtering
 
+GALog has a feature called **Message Filtering Mode** (fig. 3) which allows to filter messages by content and jump to the original location of the filtered message.
+
+<div align="center">
+<img src="https://github.com/poul1x/galog/assets/31695750/1d0a4fbc-9f74-4cd3-a684-86d1e9442c65" align="center" alt="message filtering mode" height="400"/>
+</div> <p align="center">Figure 3 - Message filtering mode</p>
+
+The basic usage of the Message filtering mode is as follows:
+- Click on **Capture** -> **Find** in the menu bar at the top to enable message filtering mode.
+- Fill the search input that appears at the bottom with some input, and click on the **Search** button.
+- Double-click on any filtered message to jump to its original location.
+- You're now out of the filtering mode. Explore the log messages around.
+- Press the `ESC` key to return back to the filtering mode.
+
+> [!TIP]
+> Instead of clicking the **Select** button, you can press `Enter` directly from the search input.
+
+> [!TIP]
+> Instead of double-clicking on a filtered message, you can switch to the filtered messages list as you would with the app list in the capture pane and press `Enter` to jump to the original message location.
+
 ### Stopping log capture
+
+To stop log capture, click on **Capture** -> **Stop** in the menu bar at the top. All captured messages will remain in the log messages pane.
 
 ### Saving log capture to file
 
-### Enable/disable live reload
+To save the captured log output, click on **Capture** -> **Save** in the menu bar at the top. The output is saved in the [brief](https://developer.android.com/tools/logcat#outputFormat) format and can be later read using **Capture** -> **Open**.
 
-### Enable/disable highlighting
+### Enable/Disable live reload
 
-### Show/hide line numbers
+The live reload feature is intended to automatically refresh the log messages pane upon app restart, clearing outdated content. It's enabled by default but can be disabled by clicking on **Capture** -> **Live Reload**.
 
-## Log message view pane
+### Enable/Disable highlighting
+
+For enhanced readability, the log message highlighting feature has been added. It allows to change the formatting or text color of the message part that matches a specific regex and is enabled by default. However, the regex may be inaccurate or matches may overlap, resulting in inconsistent highlighting. Therefore, this feature can be manually disabled by clicking on **Capture** -> **Text Highlighting**.
+
+### Show/Hide line numbers
+
+This is an optional feature to show or hide log line numbers. It's disabled by default, but can be enabled with clicking on **Capture** -> **Show line numbers**.
+
+## Log Message View Pane
+
+The Log Message View Pane (fig. 4) is designed to display log messages that are too long to fit into the GALog window. Additionally, this pane provides a button to copy the log message to the clipboard.
+
+<div align="center">
+<img src="https://github.com/poul1x/galog/assets/31695750/1bfe29fe-6c29-4c65-9c5e-e44d0d87b5f3" align="center" alt="Log message view pane" height="400"/>
+</div> <p align="center">Figure 4 - Log message view pane</p>
+
+To open the Log Message View Pane, select the message and press `Enter` or double-click on it.
+
+> [!TIP]
+> Once the Log Messages View Pane is opened, you can press the `Enter` button to copy the log message to the clipboard.
 
 ## Highlighting rules
 
