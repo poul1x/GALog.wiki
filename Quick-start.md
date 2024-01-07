@@ -1,5 +1,3 @@
-# Quick start
-
 Welcome to the GALog user manual! 
 
 ## Before getting started
