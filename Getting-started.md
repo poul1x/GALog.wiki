@@ -35,6 +35,9 @@ The process can be sped up with the use of the keyboard:
 4. Press `Enter` to initiate the capture of the app's log output.
 
 > [!TIP]
+> When the focus is on the search input, pressing the ↑ and ↓ arrows automatically switches to the app list.
+
+> [!TIP]
 > If only one app remains in the app list during the search phase, you can press `Enter` to start log capture without switching to the app list.
 
 #### Select the desired app from APK file
