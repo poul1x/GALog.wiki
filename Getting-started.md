@@ -29,7 +29,7 @@ To select the desired App, do the following:
 > Instead of clicking the **Select** button, you can use `<mouse double click>` on the application name.
 
 The process can be sped up with the use of the keyboard:
-1. Press `Ctrl+N` (⌘+N on Mac) to open the capture pane.
+1. Press `Ctrl+N` (`⌘+N` on Mac) to open the capture pane.
 2. Press `Ctrl+F` to focus on the search input and start entering the app name.
 3. Press `TAB` to switch to the app list and use ↑ and ↓ arrows to select the desired app.
 4. Press `Enter` to initiate the capture of the app's log output.
