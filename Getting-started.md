@@ -58,6 +58,13 @@ Sometimes issues may arise, causing GALog to be unable to retrieve the app list.
 
 ## Log messages pane
 
+Log messages pane (fig. 2) displays captured log output
+
+<div align="center">
+<img src="https://github.com/poul1x/galog/assets/31695750/9f6c6ca4-0d76-45cc-8469-9bc8a8992300" align="center" alt="log messages pane" height="400"/>
+</div> <p align="center">Figure 2 - Log mesages pane</p>
+
+
 ### Message filtering
 
 ### Stopping log capture
