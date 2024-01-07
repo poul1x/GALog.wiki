@@ -58,6 +58,8 @@ Sometimes issues may arise, causing GALog to be unable to retrieve the app list.
 
 ## Log messages pane
 
+### Message filtering
+
 ### Stopping log capture
 
 ### Saving log capture to file
