@@ -1,1 +1,1 @@
-Welcome to the galog wiki!
+Welcome to the GALog wiki!
