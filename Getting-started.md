@@ -75,7 +75,7 @@ GALog has a feature called *Message Filtering Mode* (fig. 3) which allows to fil
 The basic usage of the Message Filtering Mode is as follows:
 - Click on **Capture** -> **Find** in the menu bar at the top to enable Message Filtering Mode.
 - Fill the search input that appears at the bottom with some input, and click on the **Search** button.
-- Double-click on any filtered message to jump to its original location.
+- Press `Ctrl+Enter` on any filtered message to jump to its original location.
 - You're now out of the filtering mode. Explore the log messages around.
 - Press the `ESC` key to return back to the filtering mode.
 - Explore other search results
